@@ -1,4 +1,8 @@
 version: 2
+registries:
+  kkmm-core:
+    type: maven-repository
+    url: https://cdn.jsdelivr.net/gh/codeforkosen/Kakomimasu
 updates:
   - package-ecosystem: "github-actions" # See documentation for possible values
     directory: "/" # Location of package manifests
@@ -13,3 +17,5 @@ updates:
         patterns:
           - "prisma"
           - "@prisma/*"
+    registries:
+      - kkmm-core
