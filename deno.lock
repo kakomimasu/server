@@ -31,7 +31,7 @@
     "npm:@prisma/adapter-pg@7.10.0": "7.10.0",
     "npm:@prisma/client@7.10.0": "7.10.0_prisma@7.10.0__@types+react@19.3.0__react@19.3.0__react-dom@19.3.0___react@19.3.0_@types+react@19.3.0_react@19.3.0_react-dom@19.3.0__react@19.3.0",
     "npm:arctic@^3.7.0": "3.7.0",
-    "npm:openapi3-ts@4.6.1": "4.6.1",
+    "npm:openapi3-ts@4.6.3": "4.6.3",
     "npm:prisma@7.10.0": "7.10.0_@types+react@19.3.0_react@19.3.0_react-dom@19.3.0__react@19.3.0"
   },
   "jsr": {
@@ -957,8 +957,8 @@
     "ohash@2.0.11": {
       "integrity": "sha512-RdR9FQrFwNBNXAr4GixM8YaRZRJ5PUWbKYbE5eOsrwAjJW0q2REGcf79oYPsLyskQCZG1PLN+S/K1V00joZAoQ=="
     },
-    "openapi3-ts@4.6.1": {
-      "integrity": "sha512-XW9MOldkhoICNeXVzzmXzmOW5G73ppOEGmh7fLCqHjgfdEYCGGN+00MlVCeUZgovjjfC56j9tvtDt1zGabNjjA==",
+    "openapi3-ts@4.6.3": {
+      "integrity": "sha512-3KUUWpzGY/SAZ3zejYxP/0wz3gR14MW6m4jDTrNup9/AjnpcQ2MLwa9pcfNx/LXrkZBJYDqVF7reSxmuPfsjKw==",
       "dependencies": [
         "yaml"
       ]
@@ -1198,7 +1198,7 @@
       "npm:@prisma/adapter-pg@7.10.0",
       "npm:@prisma/client@7.10.0",
       "npm:arctic@^3.7.0",
-      "npm:openapi3-ts@4.6.1",
+      "npm:openapi3-ts@4.6.3",
       "npm:prisma@7.10.0"
     ]
   }
